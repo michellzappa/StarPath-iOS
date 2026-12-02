@@ -56,13 +56,13 @@ zodiac,astrology,planets,astronomy,ephemeris,moon phase,celestial,ecliptic,sky,c
 ---
 
 ## Support URL
-https://www.michellzappa.com/apps/starpath/support
+https://aesthetichermetics.com/starpath-app/support
 
 ## Marketing URL
-https://www.michellzappa.com/apps/starpath
+https://aesthetichermetics.com/starpath-app
 
 ## Privacy Policy URL
-https://www.michellzappa.com/apps/starpath/privacy
+https://aesthetichermetics.com/starpath-app/privacy
 
 ---
 
