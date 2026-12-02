@@ -33,6 +33,7 @@ struct PlanetDetailView: View {
             // Info rows in glass cards
             VStack(spacing: 2) {
                 infoRow(label: "Position", value: info.formattedPosition, icon: "mappin.and.ellipse")
+                infoRow(label: "Decan", value: info.formattedDecan, icon: "circle.grid.3x3")
                 infoRow(label: "Longitude", value: info.formattedLongitude, icon: "ruler")
                 infoRow(label: "Distance", value: info.formattedDistance, icon: "arrow.left.and.right")
                 infoRow(label: "Daily Motion", value: info.formattedSpeed, icon: info.isRetrograde ? "arrow.backward" : "arrow.forward")
@@ -62,6 +63,13 @@ struct PlanetDetailView: View {
                 } else if abs(info.dailyMotion) < 0.05 && info.id != "sun" {
                     statusBadge(text: "Stationary", color: .orange)
                 }
+            }
+
+            if let decansURL = URL(string: "https://www.aesthetichermetics.com/36decans") {
+                Link("About the 36 decans", destination: decansURL)
+                    .font(.footnote)
+                    .foregroundStyle(.secondary)
+                    .padding(.top, 12)
             }
 
             // Aspects section
