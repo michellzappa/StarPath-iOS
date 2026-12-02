@@ -191,6 +191,15 @@ struct PlanetDetailInfo: Identifiable {
     var formattedLongitude: String {
         String(format: "%.2f\u{00B0}", longitude)
     }
+    /// Decan (1, 2 or 3): the 10-degree third of the sign the body is in.
+    var decan: Int {
+        min(max(Int(degreeInSign / 10), 0), 2) + 1
+    }
+
+    /// "2nd of Sagittarius"
+    var formattedDecan: String {
+        "\(["1st", "2nd", "3rd"][decan - 1]) of \(sign.name)"
+    }
 }
 
 // MARK: - Trend Data
