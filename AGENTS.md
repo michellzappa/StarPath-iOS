@@ -2,8 +2,9 @@
 
 Starpath is an iPhone app that shows the real positions of the Sun, Moon and
 planets along the zodiac, with time travel, chart wheels, a widget and a
-Control Center control. iOS 18, Xcode 26. It has no package dependencies, makes
-no network requests and collects no data.
+Control Center control. iOS 18, Xcode 26. Its one package dependency is HouseKit
+(`HouseKitCore` and `HouseKitUI`, `exactVersion` 0.3.0), which holds the rating
+prompt. It makes no network requests and collects no data.
 
 ## Layout
 
@@ -14,6 +15,16 @@ no network requests and collects no data.
   screenshots. It has its own `AGENTS.md`. Use pnpm.
 - `skills/`, `.agents/skills/`, `.claude/skills/` and `.windsurf/skills/`
   hold the vendored `app-store-screenshots` skill (`skills-lock.json`).
+
+## Rating prompt
+
+`StarPath/RatingPrompt.swift` holds the one shared `RatingPromptController`
+(`standards/ratings.md` in `michellzappa/factory`). Only this file may touch the
+rating API. The satisfaction moment is `StarPathViewModel.jump(to:)`: the
+person arrives at a chosen date. The prompt stays off in unit tests and in UI
+tests (launch argument `-StarPathUITesting`). Starpath shows no user-facing
+errors, so it has no `recordError()` call. Pacing state stays in `UserDefaults`
+on the device. Move the HouseKit pin on purpose, in `project.pbxproj`.
 
 ## Build
 

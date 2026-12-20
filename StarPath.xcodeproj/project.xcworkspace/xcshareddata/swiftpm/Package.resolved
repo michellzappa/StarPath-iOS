@@ -1,0 +1,24 @@
+{
+  "originHash" : "8333eadb5fae6ea2c9f526d753cf3e9fbf90ede88c5b37d24ab831745d86813f",
+  "pins" : [
+    {
+      "identity" : "housekit",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/michellzappa/housekit",
+      "state" : {
+        "revision" : "d5dd6c4a92051e985743f7b7e1e2fdd6eae69cec",
+        "version" : "0.3.0"
+      }
+    },
+    {
+      "identity" : "sparkle",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/sparkle-project/Sparkle",
+      "state" : {
+        "revision" : "bef2743ccad93e1c04e70c44cd80252d90d2637f",
+        "version" : "2.11.0"
+      }
+    }
+  ],
+  "version" : 3
+}
