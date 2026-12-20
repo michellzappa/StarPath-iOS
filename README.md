@@ -16,7 +16,7 @@ Every calculation runs on the phone. The app makes no network requests and colle
 
 ## Building
 
-Open `StarPath.xcodeproj` in Xcode 26 or later and set your own development team. The app targets iOS 18. It has no package dependencies.
+Open `StarPath.xcodeproj` in Xcode 26 or later and set your own development team. The app targets iOS 18. Its one package dependency is HouseKit (`HouseKitCore` and `HouseKitUI`, pinned to 0.3.0), which holds the rating prompt.
 
 - `StarPath/` is the app. `AstronomyEngine.swift` computes the positions.
 - `StarPathWidget/` is the widget extension. It carries its own copy of the engine.

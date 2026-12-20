@@ -10,6 +10,7 @@ import SwiftUI
 import UIKit
 import Observation
 import WidgetKit
+import HouseKitCore
 
 @Observable
 final class StarPathViewModel {
@@ -125,6 +126,7 @@ final class StarPathViewModel {
             update()
         case .inactive, .background:
             invalidateTimer()
+            RatingPrompt.shared.cancelPending()
         @unknown default:
             invalidateTimer()
         }
@@ -219,13 +221,16 @@ final class StarPathViewModel {
     }
 
     func resetToNow() {
+        RatingPrompt.shared.cancelPending()
         resumeLiveUpdates()
     }
 
+    /// The person arrives at a chosen date. This is the satisfaction moment for the rating prompt.
     func jump(to date: Date) {
         pauseLiveUpdates()
         viewDate = date
         update()
+        RatingPrompt.shared.recordSatisfaction()
     }
 
     func cycleSelectedStep() {

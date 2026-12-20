@@ -7,6 +7,7 @@
 
 import SwiftUI
 import UIKit
+import HouseKitCore
 
 class AppDelegate: NSObject, UIApplicationDelegate {
     func application(
@@ -34,6 +35,10 @@ class AppDelegate: NSObject, UIApplicationDelegate {
 @main
 struct StarPathApp: App {
     @UIApplicationDelegateAdaptor(AppDelegate.self) var appDelegate
+
+    init() {
+        RatingPrompt.shared.noteLaunch()
+    }
 
     var body: some Scene {
         WindowGroup {

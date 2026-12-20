@@ -11,6 +11,8 @@
 		2F6676912F41CF7800C3BAD5 /* SwiftUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 2F6676902F41CF7800C3BAD5 /* SwiftUI.framework */; };
 		2F66769E2F41CF7900C3BAD5 /* StarPathWidgetExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 2F66768C2F41CF7700C3BAD5 /* StarPathWidgetExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
 		2F6676FD2F41DCD000C3BAD5 /* AppIcon.icon in Resources */ = {isa = PBXBuildFile; fileRef = 2F6676FC2F41DCD000C3BAD5 /* AppIcon.icon */; };
+		2F7A00012F7A000100C3BAD5 /* HouseKitCore in Frameworks */ = {isa = PBXBuildFile; productRef = 2F7A00032F7A000100C3BAD5 /* HouseKitCore */; };
+		2F7A00022F7A000100C3BAD5 /* HouseKitUI in Frameworks */ = {isa = PBXBuildFile; productRef = 2F7A00042F7A000100C3BAD5 /* HouseKitUI */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -102,6 +104,8 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				2F7A00012F7A000100C3BAD5 /* HouseKitCore in Frameworks */,
+				2F7A00022F7A000100C3BAD5 /* HouseKitUI in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -186,6 +190,8 @@
 			);
 			name = StarPath;
 			packageProductDependencies = (
+				2F7A00032F7A000100C3BAD5 /* HouseKitCore */,
+				2F7A00042F7A000100C3BAD5 /* HouseKitUI */,
 			);
 			productName = StarPath;
 			productReference = 2F0FC7FA2F410FDD00804DA9 /* StarPath.app */;
@@ -294,6 +300,9 @@
 			);
 			mainGroup = 2F0FC7F12F410FDD00804DA9;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				2F7A00052F7A000100C3BAD5 /* XCRemoteSwiftPackageReference "housekit" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 2F0FC7FB2F410FDD00804DA9 /* Products */;
 			projectDirPath = "";
@@ -787,6 +796,29 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+/* Begin XCRemoteSwiftPackageReference section */
+		2F7A00052F7A000100C3BAD5 /* XCRemoteSwiftPackageReference "housekit" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/michellzappa/housekit";
+			requirement = {
+				kind = exactVersion;
+				version = 0.3.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		2F7A00032F7A000100C3BAD5 /* HouseKitCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 2F7A00052F7A000100C3BAD5 /* XCRemoteSwiftPackageReference "housekit" */;
+			productName = HouseKitCore;
+		};
+		2F7A00042F7A000100C3BAD5 /* HouseKitUI */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 2F7A00052F7A000100C3BAD5 /* XCRemoteSwiftPackageReference "housekit" */;
+			productName = HouseKitUI;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 2F0FC7F22F410FDD00804DA9 /* Project object */;
 }
